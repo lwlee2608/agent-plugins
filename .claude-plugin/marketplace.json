@@ -1,0 +1,21 @@
+{
+  "name": "lwlee2608",
+  "owner": { "name": "lwlee2608" },
+  "plugins": [
+    {
+      "name": "discord-mcp",
+      "description": "Send, read, and react to Discord messages through your own bot.",
+      "source": { "source": "github", "repo": "lwlee2608/discord-mcp" }
+    },
+    {
+      "name": "telegram-mcp",
+      "description": "Post, read, and react to messages in your Telegram channel or group through your own bot.",
+      "source": { "source": "github", "repo": "lwlee2608/telegram-mcp" }
+    },
+    {
+      "name": "whatsapp-mcp",
+      "description": "Read WhatsApp messages and attachments from the WhatsApp Mac app. macOS only.",
+      "source": { "source": "github", "repo": "lwlee2608/whatsapp-mcp" }
+    }
+  ]
+}
