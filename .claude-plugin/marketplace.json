@@ -1,6 +1,7 @@
 {
   "name": "lwlee2608",
   "owner": { "name": "lwlee2608" },
+  "metadata": { "description": "Messaging plugins for Discord, Telegram, and WhatsApp" },
   "plugins": [
     {
       "name": "discord-mcp",
