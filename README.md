@@ -1,4 +1,4 @@
-# claude-plugins
+# agent-plugins
 
 Use these MCP servers as separate Claude Code plugins or as one Pi package.
 
@@ -9,7 +9,7 @@ Use these MCP servers as separate Claude Code plugins or as one Pi package.
 ## Pi
 
 ```sh
-pi install git:github.com/lwlee2608/claude-plugins
+pi install git:github.com/lwlee2608/agent-plugins
 ```
 
 Start Pi or run `/reload`, then check `/mcp`. The shell command `pi mcp list` does not load extensions.
@@ -43,7 +43,7 @@ sh pi/run.sh discord allow channel '#general'
 ## Claude Code
 
 ```
-/plugin marketplace add lwlee2608/claude-plugins
+/plugin marketplace add lwlee2608/agent-plugins
 /plugin install whatsapp-mcp@lwlee2608
 /plugin install telegram-mcp@lwlee2608
 /plugin install discord-mcp@lwlee2608
